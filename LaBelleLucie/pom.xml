@@ -437,5 +437,10 @@
 			<version>8u76-b04</version>
 			<scope>test</scope>
 		</dependency>
+		<!-- <dependency>
+			<groupId>cotelab</groupId>
+			<artifactId>dupfilefinder2</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+		</dependency> -->
 	</dependencies>
 </project>

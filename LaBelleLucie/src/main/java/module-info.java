@@ -24,4 +24,5 @@ module labellelucie {
 	requires javafx.web;
 	requires transitive playingcards;
 	requires javafx.base;
+	requires java.desktop;
 }
