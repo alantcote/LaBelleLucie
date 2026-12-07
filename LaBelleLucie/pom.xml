@@ -28,8 +28,8 @@
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<openjfx.version>19-ea+2</openjfx.version>
-		<java.version>17</java.version>
+		<openjfx.version>25</openjfx.version>
+		<java.version>27</java.version>
 		<timestamp>${maven.build.timestamp}</timestamp>
 		<maven.build.timestamp.format>dd-MM-yyyy HH:mm</maven.build.timestamp.format>
 		<javafx.main.class>io.github.alantcote.labellelucie.LaBelleLucie</javafx.main.class>
