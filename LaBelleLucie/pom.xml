@@ -28,8 +28,8 @@
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<openjfx.version>25</openjfx.version>
-		<java.version>27</java.version>
+		<openjfx.version>27.0.1.1</openjfx.version>
+		<java.version>27.0.1.1</java.version>
 		<timestamp>${maven.build.timestamp}</timestamp>
 		<maven.build.timestamp.format>dd-MM-yyyy HH:mm</maven.build.timestamp.format>
 		<javafx.main.class>io.github.alantcote.labellelucie.LaBelleLucie</javafx.main.class>
@@ -164,7 +164,8 @@
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-dependency-plugin</artifactId>
-				<version>3.2.0</version>
+<!--				<version>3.2.0</version>-->
+				<version>3.11.0</version>
 				<executions>
 					<execution>
 						<id>tree</id>
