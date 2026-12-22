@@ -175,8 +175,11 @@ public class FanView extends AnchorPane implements View {
 //				effect.setTopInput(colorInput);
 				
 				final InnerShadow effect = new InnerShadow();
-				effect.setOffsetX(4);
-				effect.setOffsetY(4);
+//				effect.setOffsetX(4);
+//				effect.setOffsetY(4);
+				effect.setOffsetX(0);
+				effect.setOffsetY(0);
+				effect.setRadius(20);
 				effect.setColor(Color.BLUE);
 
 				Platform.runLater(new Runnable() {
